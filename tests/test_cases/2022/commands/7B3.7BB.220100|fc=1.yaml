@@ -1,6 +1,15 @@
 command_id: 7B3.7BB.220100|fc=1
 test_cases:
 - expected_values:
+    VENUE_VSS: 50
+  response: |-
+    7BB10256201007E1000
+    7BB2168FF71554F12AE
+    7BB22A2FFFFFFFF1BFF
+    7BB23FFFFFFFFFFFFFF
+    7BB24FFFFFFFFFF32A3
+    7BB25FF01FF00000000
+- expected_values:
     VENUE_VSS: 11
   response: |-
     7BB10256201007E1000
