@@ -3,3 +3,9 @@ test_cases:
 - expected_values:
     VSS: 49
   response: 7E803410D31
+- expected_values:
+    VSS: 70
+  response: 7E803410D46
+- expected_values:
+    VSS: 85
+  response: 7E803410D55
