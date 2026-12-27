@@ -31,6 +31,22 @@ test_cases:
 - expected_values:
     VENUE_TB_FL: 27_3V
     VENUE_TB_FR: 3V+
+    VENUE_TP_FL: 30.8
+    VENUE_TP_FR: 11.4
+    VENUE_TP_RL: 0.4
+    VENUE_TT_FL: 7
+    VENUE_TT_FR: -49
+    VENUE_TW_FL: 0
+    VENUE_TW_FR: 1
+    VENUE_TW_RL: 1
+  response: |-
+    7A8101762C00BFFFF00
+    7A821009A3901009A39
+    7A8220100913602009B
+    7A823380100AAAAAAAA
+- expected_values:
+    VENUE_TB_FL: 27_3V
+    VENUE_TB_FR: 3V+
     VENUE_TP_FL: 31.4
     VENUE_TP_FR: 12.6
     VENUE_TP_RL: 0.2
